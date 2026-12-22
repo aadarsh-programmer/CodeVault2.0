@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeVault - My Code Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Snowfall -->
+    <div class="snow-container">
+        <span>❄</span><span>❄</span><span>❄</span>
+        <span>❄</span><span>❄</span><span>❄</span>
+        <span>❄</span><span>❄</span><span>❄</span>
+        <span>❄</span><span>❄</span><span>❄</span>
+        <span>❄</span><span>❄</span><span>❄</span>
+        <span>❄</span><span>❄</span><span>❄</span>
+    </div>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2 class="logo">
+                <span class="santa-hat"></span>
+                CodeVault
+            </h2>
+
+            <nav>
+                <p>Dashboard</p>
+                <p class="active">All Snippets</p>
+                <p>Favorites</p>
+            </nav>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main">
+
+            <header class="topbar">
+                <div>
+                    <h1>My Code Library</h1>
+                    <p>Store, organize and manage your code.</p>
+                </div>
+
+                <button id="addBtn" class="add-btn">
+                    + Add Snippet
+                </button>
+            </header>
+
+            <!-- Search -->
+            <div class="search-section">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search your snippets..."
+                >
+            </div>
+
+            <!-- Statistics -->
+            <section class="stats">
+                <div class="stat-card">
+                    <h2 id="totalCount">0</h2>
+                    <p>Total Snippets</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2>3</h2>
+                    <p>Languages</p>
+                </div>
+            </section>
+
+            <!-- Snippet List -->
+            <section id="snippetList" class="snippet-list">
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- Add Snippet Modal -->
+    <div id="snippetModal" class="modal hidden">
+
+        <div class="modal-content">
+
+            <h2>Add New Snippet</h2>
+
+            <input
+                type="text"
+                id="snippetTitle"
+                placeholder="Snippet title"
+            >
+
+            <select id="snippetLanguage">
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScript">JavaScript</option>
+            </select>
+
+            <textarea
+                id="snippetCode"
+                placeholder="Paste your code here..."
+            ></textarea>
+
+            <div class="modal-actions">
+                <button id="saveBtn" class="save-btn">
+                    Save Snippet
+                </button>
+
+                <button id="closeBtn" class="close-btn">
+                    Cancel
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
