@@ -44,6 +44,25 @@ This is one of my practice projects, and I hope to improve it more in the future
 
 Thanks for checking out my project!
 
+## How to Run 
+
+Step 1: Open the project
+1. Open VS Code.
+2. Click File → Open Folder.
+3. Select your Codevault2.0 folder.
+Step 2: Run the website
+1. Open index.html.
+2. Right-click anywhere inside the HTML code.
+3. Select Open with Live Server.
+Website running
+Your CodeVault website should open in your browser.
+
+If you don't see “Open with Live Server”:
+- Go to Extensions (Ctrl + Shift + X).
+- Search for Live Server.
+- Install it, then try again.
+
+
 ## AI Usage
 
 I used AI as a learning assistant while building this project. It helped me understand some concepts, fix errors and improve parts of my code.
